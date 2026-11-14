@@ -1,16 +1,16 @@
 <!-- Sleek Header with Time-based Gradient -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=aruotes&fontSize=90&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20Freelancer%20%7C%20Open%20Source&descAlignY=55&descAlign=60&fontColor=ffffff" />
+<div style="text-align: center;">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=aruotes&fontSize=90&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20Freelancer%20%7C%20Open%20Source&descAlignY=55&descAlign=60&fontColor=ffffff" alt="Header" />
 </div>
 
-<div align="center">
+<div style="text-align: center;">
   <img src="https://profile-counter.glitch.me/aruotes/count.svg" alt="Visitor Count" />
 </div>
 
 <!-- Clean, Modern Typing SVG -->
-<h3 align="center">
+<div style="text-align: center;">
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=Building+scalable+web+applications;Passionate+about+Open+Source;Freelance+Software+Engineer;Turning+ideas+into+reality..." alt="Typing SVG" />
-</h3>
+</div>
 
 ---
 
@@ -28,23 +28,23 @@ I'm a passionate **Full-Stack Developer** and **Freelancer** dedicated to buildi
 ### 💻 Tech Stack & Tools
 
 **Frontend Development**
-<p align="left">
+<p style="text-align: left;">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,tailwind,figma" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,tailwind,figma" alt="Frontend Tech" />
   </a>
 </p>
 
 **Backend Development & Databases**
-<p align="left">
+<p style="text-align: left;">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,graphql,mongodb,postgres,redis" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,graphql,mongodb,postgres,redis" alt="Backend Tech" />
   </a>
 </p>
 
 **Infrastructure & Architecture**
-<p align="left">
+<p style="text-align: left;">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux,git,github,vercel,nginx" />
+    <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux,git,github,vercel,nginx" alt="Infrastructure Tech" />
   </a>
 </p>
 
@@ -52,12 +52,12 @@ I'm a passionate **Full-Stack Developer** and **Freelancer** dedicated to buildi
 
 ### 📈 GitHub Analytics
 
-<div align="center">
+<div style="text-align: center;">
   <img src="https://github-readme-stats.vercel.app/api?username=aruotes&show_icons=true&theme=onedark&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aruotes&theme=onedark&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
 </div>
 <br>
-<div align="center">
+<div style="text-align: center;">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aruotes&layout=donut&theme=onedark&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
   <img src="https://github-profile-trophy.vercel.app/?username=aruotes&theme=onedark&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" width="48%" />
 </div>
@@ -66,7 +66,7 @@ I'm a passionate **Full-Stack Developer** and **Freelancer** dedicated to buildi
 
 ### 🌟 Let's Connect
 
-<p align="center">
+<p style="text-align: center;">
   <a href="https://twitter.com/your_twitter">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
   </a>
@@ -81,6 +81,6 @@ I'm a passionate **Full-Stack Developer** and **Freelancer** dedicated to buildi
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" />
+<p style="text-align: center;">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" alt="Footer" />
 </p>
